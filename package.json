@@ -31,6 +31,17 @@
     "eslint-plugin-react-refresh": "^0.4.6",
     "gh-pages": "^6.1.1",
     "typescript": "^5.2.2",
-    "vite": "^8.2.1"
+    "vite": "^8.4.5"
+  },
+  "pnpm": {
+    "overrides": {
+      "cross-spawn@>=7.0.0 <7.1.1": "^7.1.1",
+      "minimatch@>=7.4.0 <11.0.8": "^11.0.8",
+      "brace-expansion@<1.1.21": "^1.1.21",
+      "brace-expansion@>=2.0.0 <2.1.7": "^2.1.7",
+      "js-yaml@>=4.0.0 <4.3.2": "^4.3.2",
+      "semver@>=6.0.0 <6.3.2": "^6.3.2",
+      "semver@>=7.0.0 <7.8.6": "^7.8.6"
+    }
   }
 }
